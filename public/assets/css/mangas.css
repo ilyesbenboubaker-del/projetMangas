@@ -1,8 +1,7 @@
-.bvn {
+.bvn{
     text-align: center;
 }
 
-.img-thumbnail {
-    max-height: 350px;
-    width: auto;
+img{
+    max-height: 120px;
 }
